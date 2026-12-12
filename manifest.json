@@ -1,0 +1,11 @@
+{
+  "name": "Miss France 2027",
+  "short_name": "Miss France",
+  "description": "Application officielle du jury Miss France 2027",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090909",
+  "theme_color": "#D4AF37"
+}
